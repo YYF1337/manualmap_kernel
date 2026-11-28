@@ -1,0 +1,9 @@
+*.obj
+*.sys
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+.chk/
